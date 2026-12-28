@@ -14,7 +14,7 @@
 
 \* 星數為研究時的約略值，會隨時間變動。
 
-## Skills 索引
+## Skills 索引（45 個）
 
 ### 開發流程與工程實務（obra/superpowers）
 
@@ -27,16 +27,32 @@
 | [systematic-debugging](skills/systematic-debugging/SKILL.md) | 系統化除錯方法論 |
 | [verification-before-completion](skills/verification-before-completion/SKILL.md) | 宣告完成前的驗證紀律 |
 | [requesting-code-review](skills/requesting-code-review/SKILL.md) | 請求程式碼審查的流程 |
+| [receiving-code-review](skills/receiving-code-review/SKILL.md) | 接收並處理程式碼審查回饋 |
+| [dispatching-parallel-agents](skills/dispatching-parallel-agents/SKILL.md) | 平行派發 subagent 的模式 |
+| [subagent-driven-development](skills/subagent-driven-development/SKILL.md) | 每任務一個 subagent + 審查的執行模式 |
+| [using-git-worktrees](skills/using-git-worktrees/SKILL.md) | 用 git worktree 隔離平行工作 |
+| [finishing-a-development-branch](skills/finishing-a-development-branch/SKILL.md) | 分支完成後的整合與清理決策 |
 
 ### 工程實務（addyosmani/agent-skills）
 
 | Skill | 用途 |
 |-------|------|
+| [spec-driven-development](skills/spec-driven-development/SKILL.md) | 寫程式碼前先建規格（閘門式流程） |
+| [planning-and-task-breakdown](skills/planning-and-task-breakdown/SKILL.md) | 把工作拆成有序可驗證任務 |
+| [incremental-implementation](skills/incremental-implementation/SKILL.md) | 薄垂直切片增量交付 |
+| [api-and-interface-design](skills/api-and-interface-design/SKILL.md) | 穩定 API/介面設計、冪等鍵 |
+| [git-workflow-and-versioning](skills/git-workflow-and-versioning/SKILL.md) | Trunk-based 開發、原子 commit、semver |
 | [code-review-and-quality](skills/code-review-and-quality/SKILL.md) | 五軸多維度程式碼審查 |
+| [code-simplification](skills/code-simplification/SKILL.md) | 不改行為的程式碼簡化 |
 | [debugging-and-error-recovery](skills/debugging-and-error-recovery/SKILL.md) | 根因除錯與錯誤復原 |
 | [security-and-hardening](skills/security-and-hardening/SKILL.md) | 安全強化、威脅建模、OWASP |
+| [deprecation-and-migration](skills/deprecation-and-migration/SKILL.md) | 棄用策略與 expand/contract 遷移 |
+| [documentation-and-adrs](skills/documentation-and-adrs/SKILL.md) | ADR、文件漂移偵測 |
 | [observability-and-instrumentation](skills/observability-and-instrumentation/SKILL.md) | 日誌、指標、追蹤插樁 |
-| [test-driven-development](skills/test-driven-development/SKILL.md) | TDD（與 superpowers 版本並存，取其一使用即可） |
+| [performance-optimization](skills/performance-optimization/SKILL.md) | Core Web Vitals、N+1、量測驅動最佳化 |
+| [frontend-ui-engineering](skills/frontend-ui-engineering/SKILL.md) | Production 品質 UI、WCAG 無障礙 |
+| [ci-cd-and-automation](skills/ci-cd-and-automation/SKILL.md) | 品質閘門 pipeline、部署策略 |
+| [shipping-and-launch](skills/shipping-and-launch/SKILL.md) | 上線檢查清單、canary、錯誤預算 |
 
 ### 事件回應與值班（wshobson/agents — incident-response）
 
@@ -79,6 +95,17 @@
 | Skill | 用途 |
 |-------|------|
 | [cost-optimization](skills/cost-optimization/SKILL.md) | AWS/Azure/GCP/OCI 成本最佳化 |
+
+## Prompts（4 個，來自 obra/superpowers）
+
+可直接複製貼上的 prompt 模板：
+
+| Prompt | 用途 |
+|--------|------|
+| [prompts/code-reviewer.md](prompts/code-reviewer.md) | 派 code reviewer subagent 的完整 prompt |
+| [prompts/defense-in-depth.md](prompts/defense-in-depth.md) | 多層防禦驗證模式 |
+| [prompts/root-cause-tracing.md](prompts/root-cause-tracing.md) | 沿呼叫鏈追到原始觸發點 |
+| [prompts/condition-based-waiting.md](prompts/condition-based-waiting.md) | 測試用條件式等待取代任意 sleep |
 
 ## 使用方式
 
